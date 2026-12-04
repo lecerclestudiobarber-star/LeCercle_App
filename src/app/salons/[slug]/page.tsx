@@ -134,7 +134,8 @@ export default async function SalonPage({ params }: { params: Promise<{ slug: st
               </Link>
             </div>
             <p className="muted small">
-              Par prestation : <Link href="/homme/degrade">dégradé</Link> · <Link href="/homme/barbe">barbe</Link> ·{" "}
+              Par prestation : <Link href="/barbier-saint-denis">barbier à Saint-Denis</Link> ·{" "}
+              <Link href="/homme/degrade">dégradé</Link> · <Link href="/homme/barbe">barbe</Link> ·{" "}
               <Link href="/homme/enfant">coupe enfant</Link> · <Link href="/en" hrefLang="en">English</Link>
             </p>
           </div>

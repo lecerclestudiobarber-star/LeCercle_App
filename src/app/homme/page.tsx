@@ -49,7 +49,8 @@ export default function Homme() {
             </h2>
             <p className="muted">Tarifs TTC du salon de {mainSalon.city}. Durées indicatives.</p>
             <p className="muted small">
-              Par prestation : <Link href="/homme/degrade">dégradé</Link> · <Link href="/homme/barbe">barbe</Link> ·{" "}
+              Par prestation : <Link href="/barbier-saint-denis">barbier à Saint-Denis</Link> ·{" "}
+              <Link href="/homme/degrade">dégradé</Link> · <Link href="/homme/barbe">barbe</Link> ·{" "}
               <Link href="/homme/enfant">coupe enfant</Link>
             </p>
           </div>

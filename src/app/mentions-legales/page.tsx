@@ -5,6 +5,8 @@ import { mainSalon } from "@/data/salons";
 
 export const metadata: Metadata = {
   title: "Mentions légales",
+  description:
+    "Mentions légales du site Le Cercle, coiffeur-barbier à côté du Casa Padel, 103 rue Charles Michels à Saint-Denis : éditeur, hébergeur et contact.",
   alternates: { canonical: "/mentions-legales" },
   robots: { index: false, follow: true },
 };

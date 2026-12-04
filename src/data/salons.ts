@@ -55,12 +55,13 @@ export const salons: Salon[] = [
     googleMapsUrl:
       "https://www.google.com/maps/search/?api=1&query=Le+Cercle+Studio+Barber&query_place_id=ChIJyR13C_dv5kcRT841z4AlVi8",
     googleReviewsUrl: "https://www.google.com/maps/place/?q=place_id:ChIJyR13C_dv5kcRT841z4AlVi8",
-    rating: { value: "4,9", count: 143 },
+    rating: { value: "4,9", count: 169 },
     sameAs: [
       socials.instagram,
       socials.tiktok,
-      "https://www.planity.com/le-cercle-studio-barber-chez-casapadel-93200-saint-denis",
-      "https://www.fresha.com/a/le-cercle-coiffeur-barbier-saint-denis-saint-denis-103-rue-charles-michels-ztrzxzu1",
+      "https://www.planity.com/le-cercle-studio-barber-93200-saint-denis-sn2",
+      "https://www.fresha.com/a/le-cercle-studio-barber-saint-denis-saint-denis-103-rue-charles-michels-ck7swrle",
+      "https://www.pagesjaunes.fr/pros/65575326",
     ],
     open: true,
   },

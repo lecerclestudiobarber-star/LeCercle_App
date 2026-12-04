@@ -20,13 +20,18 @@ export type ServiceProps = {
   faq: QA[];
   /** Nom du service pour les données structurées Google. */
   serviceName: string;
+  /** Adresse de la page, si elle n'est pas sous /homme. */
+  path?: string;
+  /** Page parente (lien retour et fil d'Ariane), par défaut l'Espace Homme. */
+  parent?: { name: string; path: string };
 };
 
 /** Page de prestation (dégradé, barbe, enfant) : texte, tarifs, FAQ, liens vers la réservation et le salon. */
 export default function ServicePage(p: ServiceProps) {
   const s = mainSalon;
   const place = `service-${p.slug}`;
-  const path = `/homme/${p.slug}`;
+  const path = p.path ?? `/homme/${p.slug}`;
+  const parent = p.parent ?? { name: "Espace Homme", path: "/homme" };
   const service = {
     "@context": "https://schema.org",
     "@type": "Service",
@@ -51,15 +56,15 @@ export default function ServicePage(p: ServiceProps) {
       <JsonLd
         data={breadcrumb([
           { name: "Accueil", path: "/" },
-          { name: "Espace Homme", path: "/homme" },
+          { name: parent.name, path: parent.path },
           { name: p.crumb, path },
         ])}
       />
       <section className="section" style={{ paddingBottom: 0 }}>
         <div className="wrap cols2 end">
           <div>
-            <Link href="/homme" className="eyebrow dim link-arrow">
-              ← Espace Homme
+            <Link href={parent.path} className="eyebrow dim link-arrow">
+              ← {parent.name}
             </Link>
             <span className="eyebrow" style={{ display: "block", marginTop: 18 }}>
               {p.eyebrow}

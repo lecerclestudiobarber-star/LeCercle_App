@@ -18,7 +18,7 @@ const horaires = {
   a: "Le lundi et le mardi de 12 h à 21 h, du mercredi au samedi de 10 h à 21 h. Fermé le dimanche.",
 };
 
-export const services: Record<"degrade" | "barbe" | "enfant", ServiceProps & { metaTitle: string; metaDescription: string }> = {
+export const services: Record<"degrade" | "barbe" | "enfant" | "barbierSaintDenis", ServiceProps & { metaTitle: string; metaDescription: string }> = {
   degrade: {
     slug: "degrade",
     crumb: "Dégradé",
@@ -117,6 +117,43 @@ export const services: Record<"degrade" | "barbe" | "enfant", ServiceProps & { m
       {
         q: "Peut-on venir avec plusieurs enfants ?",
         a: "Oui. Pour éviter l'attente, réservez un créneau par enfant en ligne, ou appelez le salon au 09 48 19 48 24.",
+      },
+      rdv,
+      horaires,
+    ],
+  },
+  barbierSaintDenis: {
+    slug: "barbier-saint-denis",
+    path: "/barbier-saint-denis",
+    parent: { name: "Le salon de Saint-Denis", path: "/salons/saint-denis" },
+    crumb: "Barbier à Saint-Denis",
+    serviceName: "Barbier et coiffeur homme",
+    metaTitle: "Barbier à Saint-Denis : coupe homme dès 24 €",
+    metaDescription:
+      "Barbier et coiffeur homme à Saint-Denis, près de Pleyel, du Stade de France et de la gare : coupe 24 €, coupe et barbe 35 €. Avec ou sans rendez-vous.",
+    eyebrow: "Barbier · Coiffeur homme · Saint-Denis",
+    title: "Barbier à Saint-Denis,",
+    titleEm: "entre la gare et Pleyel.",
+    lede: "Coupe homme, dégradé, barbe et coupe enfant, à côté du Casa Padel, 103 rue Charles Michels. Avec ou sans rendez-vous, du lundi au samedi jusqu'à 21 h. Coupe tondeuse dès 24 €.",
+    pricesTitle: "Les coupes les plus demandées",
+    prices: pick("Coupe tondeuse", "Coupe ciseaux", "Signature tondeuse", "Barbe signature", "Coupe enfant tondeuse"),
+    body: [
+      "Depuis la gare de Saint-Denis (RER D, ligne H, tramway T1), le salon est à environ 600 m, une dizaine de minutes à pied. Le centre-ville et la basilique sont à environ 1,2 km.",
+      "Depuis Pleyel, la station Saint-Denis – Pleyel (métro 14) est à environ 1,3 km. Depuis le Stade de France et La Plaine, comptez environ 1,2 km.",
+      "En voiture, un parking est accessible aux clients. Le salon est ouvert à tous, joueurs de padel ou non.",
+    ],
+    faq: [
+      {
+        q: "Où se trouve le barbier ?",
+        a: "Au 103 rue Charles Michels, 93200 Saint-Denis, à côté du Casa Padel, entre la gare de Saint-Denis et Pleyel.",
+      },
+      {
+        q: "Le salon est-il proche du Stade de France ?",
+        a: "Oui, il est à environ 1,2 km du Stade de France et à environ 1,3 km de la station Saint-Denis – Pleyel (métro 14).",
+      },
+      {
+        q: "Coupez-vous aux ciseaux ou seulement à la tondeuse ?",
+        a: "Les deux : coupe tondeuse 24 €, coupe ciseaux 29 €, et 3 € de plus avec shampoing. Coupe et barbe à partir de 35 €.",
       },
       rdv,
       horaires,

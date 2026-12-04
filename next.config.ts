@@ -5,6 +5,13 @@ const nextConfig: NextConfig = {
   // Anciennes adresses du site : redirigées vers les nouvelles pour garder le référencement.
   async redirects() {
     return [
+      // Une seule version du site pour Google : www.lecerclestudio.com renvoie vers lecerclestudio.com.
+      {
+        source: "/:path*",
+        has: [{ type: "host", value: "www.lecerclestudio.com" }],
+        destination: "https://lecerclestudio.com/:path*",
+        permanent: true,
+      },
       { source: "/homme/services", destination: "/homme", permanent: true },
       { source: "/homme/salons", destination: "/salons", permanent: true },
       { source: "/homme/reservation", destination: "/salons/saint-denis", permanent: true },
